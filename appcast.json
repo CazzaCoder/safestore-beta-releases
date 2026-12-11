@@ -1,12 +1,12 @@
 {
   "version": "0.3",
-  "build": "101",
-  "notes": "Smoother screens while transfers run.\n\n- The window stays responsive while cards copy, check and upload, including cards with thousands of photos\n- The transfer log and the office's Notion row now show the upload speed\n- No change to how footage is copied or verified\n- If this update won't install: download SafeStore.dmg from the beta releases page, quit SafeStore with nothing transferring, then drag the new SafeStore into Applications. Updates work by themselves after that",
+  "build": "103",
+  "notes": "Test build: sign in with your Wedflow account.\n\n- SafeStore now asks you to sign in with your Wedflow account. Your office invites you first.\n- Not invited yet? Choose Not now and ask the office.\n- Back to the normal version any time: Settings \u2192 Updates \u2192 Return to stable\n- No change to how footage is copied or verified",
   "minOS": "13.0",
-  "dmgURL": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/build-101/SafeStore.dmg",
-  "dmgShareUrl": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/build-101/SafeStore.dmg",
-  "sha256": "c2f7f19d03870be481d1b7061b6d84b35e7f561f5d479c39215af3ea12188d8c",
-  "size": 12403818,
-  "publishedAt": "2026-11-17T22:17:06Z",
+  "dmgURL": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/build-103/SafeStore.dmg",
+  "dmgShareUrl": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/build-103/SafeStore.dmg",
+  "sha256": "5d95dedb9e6b6033e40138b634bc24defffb4a5fd8103bb8df7d66cc4f78cc2f",
+  "size": 13526207,
+  "publishedAt": "2026-12-11T02:56:59Z",
   "readsLedgerSchema": 2
 }
