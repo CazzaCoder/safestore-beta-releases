@@ -1,11 +1,11 @@
 {
  "version": "0.3",
- "build": "98",
- "notes": "Fixes from the latest round of beta testing.\n\n- When the internet is too unstable to upload, SafeStore says so and keeps re-checking Dropbox on its own\n- The verified count only includes cards whose backup check has finished\n- No change to how footage is copied",
+ "build": "100",
+ "notes": "Windows test build 100.\n- Reminders and backup notifications now show up in Windows.\n- If one clip's backup copy is bad, the rest of the card still uploads. That clip stays flagged until it's fixed.\n- New setting: Limit maximum disk usage (on by default).\n- Many fixes brought over from the Mac app.",
  "minOS": "10.0.17763",
- "setupURL": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/windows-0.3.98/SafeStoreSetup.exe",
- "sha256": "0df28ed3d3986cdc2be049e9d72675374c7b3e0dabf8671dae3c7e30d1d8afdf",
- "size": 107835207,
- "publishedAt": "2026-11-04T04:03:41Z",
+ "setupURL": "https://github.com/CazzaCoder/safestore-beta-releases/releases/download/windows-0.3.100/SafeStoreSetup.exe",
+ "sha256": "0ba0a86af021bbd9c2701b0892ced36b169330964c608caa13cc0b2bde84b543",
+ "size": 109768531,
+ "publishedAt": "2026-12-16T02:13:56Z",
  "readsLedgerSchema": 1
 }

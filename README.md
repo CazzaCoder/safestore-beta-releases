@@ -13,6 +13,6 @@ live in [SafeStore-releases](https://github.com/CazzaCoder/SafeStore-releases).
 
 [Download SafeStore.dmg (beta)](https://github.com/CazzaCoder/safestore-beta-releases/releases/download/build-103/SafeStore.dmg)
 
-## Current beta Windows: 98
+## Current beta Windows: 100
 
-[Download SafeStoreSetup.exe (beta)](https://github.com/CazzaCoder/safestore-beta-releases/releases/download/windows-0.3.98/SafeStoreSetup.exe)
+[Download SafeStoreSetup.exe (beta)](https://github.com/CazzaCoder/safestore-beta-releases/releases/download/windows-0.3.100/SafeStoreSetup.exe)
